@@ -1,0 +1,77 @@
+/* General Layout */
+body {
+  font-family: 'Segoe UI', Roboto, Helvetica, Arial, sans-serif;
+  color: #333;
+  line-height: 1.6;
+  max-width: 800px;
+  margin: 40px auto;
+  padding: 0 20px;
+  background-color: #f9f9fb;
+}
+
+/* Welcome Section */
+.welcome {
+  text-align: center;
+  padding: 40px 20px;
+  background: linear-gradient(135deg, #0052cc 0%, #0747a6 100%);
+  color: white;
+  border-radius: 12px;
+  box-shadow: 0 4px 12px rgba(0, 0, 0, 0.1);
+  margin-bottom: 30px;
+}
+
+.welcome h1 {
+  margin: 0 0 10px 0;
+  font-size: 2.2rem;
+  letter-spacing: -0.5px;
+}
+
+.welcome p {
+  margin: 0;
+  opacity: 0.9;
+  font-size: 1.1rem;
+}
+
+hr {
+  border: 0;
+  height: 1px;
+  background: #e0e0e0;
+  margin: 40px 0;
+}
+
+/* Latest Updates Header */
+h3 {
+  color: #172b4d;
+  font-size: 1.5rem;
+  margin-bottom: 20px;
+  border-left: 4px solid #0052cc;
+  padding-left: 15px;
+}
+
+/* Update List & Items */
+.update-list {
+  display: grid;
+  gap: 16px;
+}
+
+.update-item {
+  background: white;
+  padding: 20px;
+  border-radius: 8px;
+  border: 1px solid #dfe1e6;
+  transition: transform 0.2s ease, box-shadow 0.2s ease;
+  cursor: pointer;
+}
+
+.update-item:hover {
+  transform: translateY(-2px);
+  box-shadow: 0 4px 20px rgba(0, 0, 0, 0.08);
+  border-color: #0052cc;
+}
+
+.update-item h4 {
+  margin: 0;
+  color: #0052cc;
+  font-size: 1rem;
+  font-weight: 600;
+}

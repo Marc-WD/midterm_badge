@@ -1,0 +1,63 @@
+/* Heading Style */
+.heading {
+  color: #172b4d;
+  font-size: 1.8rem;
+  font-weight: 700;
+  margin-top: 40px;
+  margin-bottom: 15px;
+  letter-spacing: 1px;
+  position: relative;
+}
+
+/* Optional: Subtle underline accent for the heading */
+.heading::after {
+  content: '';
+  display: block;
+  width: 50px;
+  height: 4px;
+  background-color: #0052cc;
+  margin-top: 8px;
+  border-radius: 2px;
+}
+
+/* Descriptive Text */
+p {
+  color: #5e6c84;
+  font-size: 1.05rem;
+  margin-bottom: 25px;
+}
+
+/* Status Snapshot Box */
+.status-box {
+  background-color: #ebf2ff; /* Light blue tint */
+  border: 1px solid #bcdaff;
+  border-radius: 8px;
+  padding: 20px;
+  margin: 30px 0;
+  display: flex;
+  flex-direction: column;
+  gap: 10px;
+}
+
+.status-box p {
+  margin: 0;
+  font-size: 0.95rem;
+  color: #0747a6;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+}
+
+.status-box strong {
+  color: #172b4d;
+  font-weight: 600;
+}
+
+/* Responsive adjustment for the status box */
+@media (min-width: 600px) {
+  .status-box {
+    flex-direction: row;
+    justify-content: space-around;
+    text-align: center;
+  }
+}
